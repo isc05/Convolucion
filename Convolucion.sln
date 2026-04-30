@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Convolucion", "Convolucion.csproj", "{50E6FAD4-E24E-4140-91A0-A43321E0F1F9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{50E6FAD4-E24E-4140-91A0-A43321E0F1F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50E6FAD4-E24E-4140-91A0-A43321E0F1F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50E6FAD4-E24E-4140-91A0-A43321E0F1F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50E6FAD4-E24E-4140-91A0-A43321E0F1F9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F5AC6AFE-EF16-4C39-A30B-3C83A692D486}
+	EndGlobalSection
+EndGlobal
